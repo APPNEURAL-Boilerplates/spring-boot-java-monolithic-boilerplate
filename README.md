@@ -19,7 +19,7 @@ It is one deployable application, organized by feature modules so it can grow wi
 ## Structure
 
 ```txt
-springboot-monolithic-boilerplate/
+spring-boot-java-monolithic-boilerplate/
 ├─ src/
 │  ├─ main/
 │  │  ├─ java/com/example/monolith/
@@ -105,7 +105,7 @@ You can run sample requests from `http/requests.http` in IntelliJ IDEA, VS Code 
 
 ```bash
 mvn clean package
-java -jar target/springboot-monolithic-boilerplate-0.1.0.jar
+java -jar target/spring-boot-java-monolithic-boilerplate-0.1.0.jar
 ```
 
 ## Docker

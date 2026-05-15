@@ -28,5 +28,5 @@ This repository is a Spring Boot modular monolith boilerplate.
 mvn spring-boot:run
 mvn test
 mvn clean package
-java -jar target/springboot-monolithic-boilerplate-0.1.0.jar
+java -jar target/spring-boot-java-monolithic-boilerplate-0.1.0.jar
 ```

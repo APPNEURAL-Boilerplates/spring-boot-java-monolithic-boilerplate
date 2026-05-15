@@ -27,7 +27,7 @@ class RootControllerTest {
             .andExpect(status().isOk())
             .andExpect(header().string("X-Request-Id", "test-request-id"))
             .andExpect(jsonPath("$.ok").value(true))
-            .andExpect(jsonPath("$.data.name", containsString("springboot-monolithic-boilerplate")))
+            .andExpect(jsonPath("$.data.name", containsString("spring-boot-java-monolithic-boilerplate")))
             .andExpect(jsonPath("$.requestId").value("test-request-id"));
     }
 }

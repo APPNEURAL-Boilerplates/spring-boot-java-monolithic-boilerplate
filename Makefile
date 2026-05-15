@@ -16,7 +16,7 @@ package:
 	mvn clean package
 
 run:
-	java -jar target/springboot-monolithic-boilerplate-0.1.0.jar
+	java -jar target/spring-boot-java-monolithic-boilerplate-0.1.0.jar
 
 docker-up:
 	docker compose up --build

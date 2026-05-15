@@ -1,6 +1,6 @@
 spring:
   application:
-    name: springboot-monolithic-boilerplate
+    name: spring-boot-java-monolithic-boilerplate
   profiles:
     active: ${SPRING_PROFILES_ACTIVE:local}
   jackson:

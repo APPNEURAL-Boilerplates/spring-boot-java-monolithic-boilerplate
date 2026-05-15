@@ -12,9 +12,9 @@
     </parent>
 
     <groupId>com.example</groupId>
-    <artifactId>springboot-monolithic-boilerplate</artifactId>
+    <artifactId>spring-boot-java-monolithic-boilerplate</artifactId>
     <version>0.1.0</version>
-    <name>springboot-monolithic-boilerplate</name>
+    <name>spring-boot-java-monolithic-boilerplate</name>
     <description>Spring Boot modular monolith boilerplate</description>
 
     <properties>
